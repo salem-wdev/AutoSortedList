@@ -3,10 +3,10 @@
     /// <summary>
     /// Represents an architectural contract for an auto-incrementing sorted list, 
     /// combining the structural features of sorted dictionaries with database-like automatic 
-    /// unique numeric key generation.
+    /// unique numeric key generation, supporting resource cleanup for thread-safe primitives.
     /// </summary>
     /// <typeparam name="TValue">The type of elements stored in the list.</typeparam>
-    public interface IAutoSortedList<TValue> : ICollection<TValue>
+    public interface IAutoSortedList<TValue> : ICollection<TValue>, IDisposable
     {
         /// <summary>
         /// Safely adds a new element to the list and automatically generates a unique 
