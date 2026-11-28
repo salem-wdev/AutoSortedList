@@ -22,11 +22,10 @@
 
         /// <summary>
         /// Searches for and retrieves an element instantly using its specified numeric key, 
-        /// utilizing lock-free optimization for reads.
+        /// utilizing thread-safe concurrent read optimization.
         /// </summary>
         /// <param name="key">The unique numeric key of the element to search for.</param>
         /// <returns>The element (<typeparamref name="TValue"/>) matching the specified key.</returns>
-        /// <exception cref="KeyNotFoundException">Thrown when the key does not exist in the list.</exception>
         TValue Find(int key);
     }
 }
