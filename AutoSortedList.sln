@@ -3,7 +3,9 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.37516.0 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoSortedList", "AutoSortedList.csproj", "{19997CFD-8CD3-4732-8158-C4E5CE12B597}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoSortedList", "src\Abstraction\AutoSortedList.csproj", "{C6A27469-383D-2862-7920-50E2A48CF6FA}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,13 +13,16 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{19997CFD-8CD3-4732-8158-C4E5CE12B597}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{19997CFD-8CD3-4732-8158-C4E5CE12B597}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{19997CFD-8CD3-4732-8158-C4E5CE12B597}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{19997CFD-8CD3-4732-8158-C4E5CE12B597}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C6A27469-383D-2862-7920-50E2A48CF6FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6A27469-383D-2862-7920-50E2A48CF6FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6A27469-383D-2862-7920-50E2A48CF6FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6A27469-383D-2862-7920-50E2A48CF6FA}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C6A27469-383D-2862-7920-50E2A48CF6FA} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {DB570543-FEEB-473E-B102-6AE036807725}
